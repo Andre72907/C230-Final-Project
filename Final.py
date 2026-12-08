@@ -17,7 +17,7 @@ def getData():
     # Here AI helped me with the below variable.
     # It was intitally not working and kept bouncing back 
     # errors as it could not properly find my csv.
-    DIRNAME = r"C:\Users\gagne\OneDrive - Bentley University\CS230\Final Project"
+    DIRNAME = os.path.dirname(os.path.abspath(__file__))
     EXT = ".csv"
     date_dict = {}
     for file_f in os.scandir(DIRNAME):
